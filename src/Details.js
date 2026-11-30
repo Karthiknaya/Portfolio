@@ -3,7 +3,6 @@
 import logogradient from "./assets/logo.svg";
 import logo from "./assets/logo2.svg";
 // Profile Image
-import profile from "./assets/profile.jpg";
 // Tech stack images
 import html from "./assets/techstack/html.png";
 import css from "./assets/techstack/css.png";
@@ -43,6 +42,8 @@ import projectImage3 from "./assets/projects/Youtube.jpg";
 import projectImage4 from "./assets/projects/atm.jpg";
 import projectImage5 from "./assets/projects/BookBazaar.jpg";
 import projectImage6 from "./assets/projects/simon game.jpg";
+import authifyImage from "./assets/projects/project1.jpg";
+import retailBillingImage from "./assets/projects/retail-billing.svg";
 
 // Logos
 export const logos = {
@@ -53,61 +54,92 @@ export const logos = {
 // Enter your Personal Details here
 export const personalDetails = {
   name: "Karthik Nayak",
-  Edu:"BE Electronics & Communications Engineering Graduate,",
-  tagline: "Full Stack Developer & Competitive Programmer.",
-  img: profile,
-  about: `I am a 2023 BE-Electronics & Communication Engineering Graduate with an aggregate of 8.8 CGPA, Proficient in algorithmic problem solving using Java,C,C++, MERN stack developer,Strong DSA,OOPs,OS,CCN,DBMS,JavaScript knowledge,Solved 1000+ problems on Leetcode+GFG, Completed 2 months of Full stack developer internship at Accelerlab Solutions Pvt Ltd.`,
+  role: "Associate Engineer II · Cloud, DevOps & Software",
+  tagline: "Building reliable cloud platforms and thoughtful software.",
+  img: "/karthik-portrait.jpg",
+  resume: "https://drive.google.com/drive/folders/1yVo3H-ZbBOf2FcFiFsdFEWny0sXhoCCR",
+  about: `Software engineer with 1.5+ years of experience across cloud infrastructure, DevOps, platform engineering, and full-stack development. At United Airlines, I build reusable Terraform modules, automate Harness CI/CD workflows, manage AWS platform services, and strengthen DevSecOps practices. Previously, at EMotorad, I built backend services, REST APIs, telemetry dashboards, and event-driven notifications. I hold a BE in Electronics & Communication Engineering with an 8.8/10 CGPA and enjoy turning complex problems into scalable, dependable solutions.`,
 };
 
 // Enter your Social Media URLs here
 export const socialMediaUrl = {
-  linkdein: "https://www.linkedin.com/in/karthik-nayak-756556222/",
+  linkedin: "https://www.linkedin.com/in/karthik-nayak-756556222/",
   github: "https://github.com/Karthiknaya",
-  twitter: "https://twitter.com/",
-  instagram: "https://www.instagram.com/",
+  leetcode: "https://leetcode.com/Nayakkarthik/",
+  geeksforgeeks: "https://www.geeksforgeeks.org/user/nayakkartthik13149/",
+  portfolio: "https://karthiknayakportfolio.netlify.app/",
 };
 
 // Enter your Work Experience here
 export const workDetails = [
   {
-    Position: "Full Stack Web Developer Intern",
-    Company: `Accelerlab Solutions Pvt Ltd`,
-    Location: "Mangalore Karnataka",
-    Type: "Internship",
-    Duration: "Feb 2023 - March 2023",
+    Position: "Associate Engineer II – Software, Cloud & DevOps",
+    Company: "United Airlines",
+    Location: "Cloud Platform Engineering",
+    Type: "Full-time",
+    Duration: "Aug 2025 – Present",
+    highlights: [
+      "Enhanced reusable Terraform modules for EKS, Lambda, DynamoDB, IAM, and VPC with Bottlerocket AMI support, Helm-based EKS add-ons using IRSA, release tagging, and Terragrunt multi-environment deployments—reducing infrastructure provisioning effort by ~40%.",
+      "Designed and maintained 20+ Harness CI/CD pipelines and reusable templates for Kubernetes, Lambda, and DynamoDB workloads. Jira-driven release automation helped reduce onboarding effort by ~35% across 20+ application teams.",
+      "Managed shared AWS platform services including EKS, Lambda, DynamoDB, JFrog Artifactory, and Dynatrace to support production deployments, artifact lifecycle management, observability, and operational stability.",
+      "Built a Python-based Technology Lifecycle Management platform that scans GitHub repositories, Terraform configurations, source code, and pull requests to surface resource versions, EOL technologies, lifecycle risks, remediation health, and technology posture through role-specific dashboards.",
+      "Remediated 100+ Wiz security findings and managed Docker image versioning and promotions in Artifactory, strengthening DevSecOps and deployment security.",
+      "Partnered with application SPOCs, QA, SRE, and security teams to onboard services, troubleshoot deployments, and improve production release reliability.",
+    ],
   },
   {
-    Position: "Technical Apprenticeship",
-    Company: `Apna College`,
-    Location: "Remote",
-    Type: "Apprenticeship",
-    Duration: "June 2023 - Feb 2024",
+    Position: "SDE Intern (Full Stack)",
+    Company: "EMotorad",
+    Location: "Pune, Maharashtra, India",
+    Type: "Internship",
+    Duration: "Mar 2025 – Aug 2025",
+    highlights: [
+      "Developed Node.js, Express.js, and MongoDB services and REST APIs with token-based authentication and optimized schemas and queries, improving backend efficiency by 40% and reducing API response time by 30%.",
+      "Built React, Next.js, and TypeScript analytics dashboards using WebSockets, MQTT, AWS Glue, and Amazon Athena to process and visualize 1M+ telemetry data points for GPS tracking, diagnostics, battery health, and firmware management.",
+      "Created event-driven notification services with Apache Kafka, Firebase Cloud Messaging, and Firebase Functions to enable real-time updates and improve application engagement.",
+    ],
   },
 ];
 
 // Enter your Education Details here
 export const eduDetails = [
   {
-    Position: "Bachelors in Electronics & Communication - 8.8 CGPA",
-    Company: `Mangalore Institute of Technology & Engineering`,
-    Location: "Mangalore",
-    Type: "Full Time",
-    Duration: "August 2019 - May 2023",
+    Position: "Bachelor of Engineering, Electronics & Communication",
+    Company: "Mangalore Institute of Technology & Engineering",
+    Location: "Karnataka, India · CGPA: 8.8/10",
+    Type: "Education",
+    Duration: "Aug 2019 – Jun 2023",
   },
   {
-    Position: "12th PCMB - 87%",
-    Company: "Karnataka Public School Muniyal Udupi",
-    Location: "Karkala",
-    Type: "Full Time",
-    Duration: "June 2017 - March 2019",
+    Position: "12th PCMB · 87%",
+    Company: "Karnataka Public School, Muniyal Udupi",
+    Location: "Karkala, Karnataka",
+    Type: "Education",
+    Duration: "Jun 2017 – Mar 2019",
   },
   {
-    Position: "SSLC - 92.16%",
-    Company: "Govt HighSchool Koodabettu Mala",
-    Location: "Karkala",
-    Type: "Full Time",
-    Duration: "June 2014 - April 2017",
+    Position: "SSLC · 92.16%",
+    Company: "Government High School, Koodabettu Mala",
+    Location: "Karkala, Karnataka",
+    Type: "Education",
+    Duration: "Jun 2014 – Apr 2017",
   },
+];
+
+export const skillGroups = [
+  { category: "Languages", skills: ["Java", "JavaScript", "TypeScript", "Python", "C++"] },
+  { category: "Cloud & DevOps", skills: ["AWS", "EKS", "EC2", "Lambda", "S3", "DynamoDB", "IAM", "VPC", "Terraform", "Terragrunt", "Docker", "Kubernetes", "Helm", "Harness CI/CD", "JFrog Artifactory", "Dynatrace", "Wiz"] },
+  { category: "Backend & Messaging", skills: ["Spring Boot", "Spring Security", "Hibernate", "JPA", "Node.js", "Express.js", "REST APIs", "Apache Kafka"] },
+  { category: "Frontend", skills: ["React.js", "Next.js", "Redux", "Tailwind CSS"] },
+  { category: "Data & Databases", skills: ["MySQL", "MongoDB", "Firebase", "Amazon Athena", "AWS Glue"] },
+  { category: "Scripting & Tools", skills: ["Python scripting", "Bash", "Linux", "Git", "GitHub", "Maven", "Postman", "Jira"] },
+];
+
+export const accomplishments = [
+  { value: "1,000+", label: "LeetCode problems solved", detail: "1700+ contest rating · 4-star" },
+  { value: "500+", label: "GeeksforGeeks problems solved", detail: "Data structures & algorithms" },
+  { value: "Winner", label: "AlgoBattle Coding Challenge", detail: "Department of ECE, MITE" },
+  { value: "Mentor", label: "DSA Instructor", detail: "Mentored Alpha Batch students in Java" },
 ];
 
 // Tech Stack and Tools
@@ -148,6 +180,23 @@ export const techStackDetails = {
 // Enter your Project Details here
 export const projectDetails = [
   {
+    title: "Authify — Email Verification & Authentication",
+    image: authifyImage,
+    description: "A secure authentication platform with JWT-based login, OTP email verification, and password recovery. Built REST APIs with Spring Boot and Spring Security, integrated Brevo SMTP with STARTTLS, and created responsive React workflows for sign-in and account recovery.",
+    techstack: "Java, Spring Boot, Spring Security, JWT, React, MySQL, Brevo SMTP",
+    previewLink: "",
+    githubLink: "https://github.com/Karthiknaya/Email-Notification-Verification-System",
+  },
+  {
+    title: "Retail Billing Software",
+    image: retailBillingImage,
+    date: "Sep 2024 – Jan 2025",
+    description: "Developed a retail billing platform with role-based access for admins and users. The admin dashboard supports product and category management, user administration, cart-based checkout, and Razorpay payments. The user dashboard provides order tracking, today's sales, and printable receipts.",
+    techstack: "React.js, Bootstrap 5, Axios, Spring Boot, JPA, MySQL, Maven, Razorpay",
+    previewLink: "",
+    githubLink: "",
+  },
+  {
     title: "EASYSHARE",
     image: projectImage1,
     description: `Developed a file-sharing web application to 
@@ -160,7 +209,7 @@ export const projectDetails = [
     navigation and efficient file management. `,
     techstack: "React.js, Node.js, Express.js, MongoDB",
     previewLink: "",
-    githubLink: "https://github.com",
+    githubLink: "",
   },
   {
     title: "BookBazaar",
@@ -171,7 +220,7 @@ Created a responsive, dynamic front-end with React for seamless user interaction
 Ensured data security and efficient storage with MongoDB, handling user data effectively.`,
     techstack: "MongoDB, Express.js, React.js, Node.js",
     previewLink: "",
-    githubLink: "https://github.com",
+    githubLink: "",
   },
   {
     title: "ATM Operations Management",
@@ -233,5 +282,5 @@ Enhanced user experience with responsive design and smooth animations using CSS 
 // Enter your Contact Details here
 export const contactDetails = {
   email: "nayakkarthik13149@gmail.com",
-  phone: "+91 12345 67890",
+  phone: "+91 7411487153",
 };

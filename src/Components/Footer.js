@@ -1,17 +1,15 @@
 import React from "react";
+import { socialMediaUrl } from "../Details";
+
 function Footer() {
   return (
-    <footer className="container mx-auto py-1 fixed bottom-0 md:left-20 bg-white dark:bg-dark-mode">
-      <p className="text-xs text-center text-dark-content dark:text-light-content w-full">
-        <a
-          className="font-medium"
-          href="https://pavanmg.in"
-          target="_blank"
-          rel="noreferrer noopener"
-        >
-        </a>
-      </p>
+    <footer className="site-footer">
+      <div className="footer-inner page-width">
+        <p>© {new Date().getFullYear()} Karthik Nayak <span>· Built with care.</span></p>
+        <div><a href={socialMediaUrl.github} target="_blank" rel="noreferrer">GitHub ↗</a><a href={socialMediaUrl.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a><a href={socialMediaUrl.geeksforgeeks} target="_blank" rel="noreferrer">GeeksforGeeks ↗</a></div>
+      </div>
     </footer>
   );
 }
+
 export default Footer;
