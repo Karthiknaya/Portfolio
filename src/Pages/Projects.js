@@ -4,27 +4,28 @@ import { projectDetails } from "../Details";
 
 function Projects() {
   return (
-    <main className="container mx-auto max-width  mb-20">
-      <section>
-        <h1 style={{color:"orange"}} className="text-2xl text-dark-heading dark:text-light-heading md:text-4xl xl:text-5xl xl:leading-tight font-bold">
-          Projects
-        </h1>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-10">
-          {React.Children.toArray(
-            projectDetails.map(
-              ({ title, image, description, techstack, previewLink, githubLink }) => (
-                <Project
-                  title={title}
-                  image={image}
-                  description={description}
-                  techstack={techstack}
-                  previewLink={previewLink}
-                  githubLink={githubLink}
-                />
-              )
+    <main className="site-main page-width projects-page">
+      <section className="page-intro">
+        <p className="eyebrow">THINGS I’VE BUILT</p>
+        <h1>Selected <span>projects.</span></h1>
+        <p>A mix of product engineering, backend systems, and hands-on experimentation. Each project is an opportunity to make something useful and learn by building.</p>
+      </section>
+      <section className="project-grid" aria-label="Project portfolio">
+        {React.Children.toArray(
+          projectDetails.map(
+            ({ title, image, date, description, techstack, previewLink, githubLink }) => (
+              <Project
+                title={title}
+                image={image}
+                date={date}
+                description={description}
+                techstack={techstack}
+                previewLink={previewLink}
+                githubLink={githubLink}
+              />
             )
-          )}
-        </div>
+          )
+        )}
       </section>
     </main>
   );
